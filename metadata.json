@@ -1,0 +1,7 @@
+{
+  "name": "Visionary AI - Real-time Scene Narrator",
+  "description": "An intelligent real-time observer that monitors your webcam, detects visual changes, and provides automated spoken descriptions of the scene.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
